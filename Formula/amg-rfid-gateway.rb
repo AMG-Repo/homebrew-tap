@@ -1,16 +1,16 @@
 class AmgRfidGateway < Formula
   desc "AMG RFID Edge Gateway — syncs RFID readings from antennas to VPS"
   homepage "https://github.com/AMG-Repo/amg-rfid-gateway"
-  version "0.8.10"
+  version "0.8.11"
   license "MIT"
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/AMG-Repo/amg-rfid-gateway/releases/download/v0.8.10/amg-rfid-gateway-v0.8.10-linux-arm64.tar.gz"
-      sha256 "87722f37042148e82053d2b9de649b1d93a90992c90aff117c864dc2400527dc"
+      url "https://github.com/AMG-Repo/amg-rfid-gateway/releases/download/v0.8.11/amg-rfid-gateway-v0.8.11-linux-arm64.tar.gz"
+      sha256 "b4e218834d065a383b89195fe062c919ea75665d908aa36d6508f4a3a27d196a"
     else
-      url "https://github.com/AMG-Repo/amg-rfid-gateway/releases/download/v0.8.10/amg-rfid-gateway-v0.8.10-linux-amd64.tar.gz"
-      sha256 "f10910468cc29ebafe4fdc6713bd7a9f7e5e551679d1251802d7a6b27ce1a84d"
+      url "https://github.com/AMG-Repo/amg-rfid-gateway/releases/download/v0.8.11/amg-rfid-gateway-v0.8.11-linux-amd64.tar.gz"
+      sha256 "b6f83bacccd4c6f512c0794218f4b39b30bd4f59c42df828f50477483a24f4b8"
     end
   end
 
